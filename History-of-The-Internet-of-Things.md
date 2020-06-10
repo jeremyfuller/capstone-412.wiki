@@ -8,4 +8,5 @@ Another benefit of IoT is that it can help automate processes for businesses. If
 
 ***
 
-****[Back](https://github.com/jeremyfuller/capstone-412/wiki/Background)****                     ****[Topic Theory](https://github.com/jeremyfuller/capstone-412/wiki/Topic-Theory)****
+****[Back](https://github.com/jeremyfuller/capstone-412/wiki/Background)****
+****[Topic Theory](https://github.com/jeremyfuller/capstone-412/wiki/Topic-Theory)****

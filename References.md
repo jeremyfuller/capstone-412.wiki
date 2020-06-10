@@ -1,7 +1,7 @@
 1. Badran, H. (2019). IoT Security and Consumer Trust. _Proceedings of the 20th Annual International Conference on Digital Government Research,_ 133–140. https://doi.org/10.1145/3325112.3325234
 2. Braden, R. (1989, October). Requirements for Internet Hosts - Communication Layers. Retrieved from https://tools.ietf.org/html/rfc1122 
 3. Braden, R. (n.d.). Requirements for Internet Hosts - Application and Support. Retrieved April 28, 2020, from https://tools.ietf.org/html/rfc1123 
-4. Chaudhuri, A. (2018). _Internet of Things, for Things, and by Things._ Auerbach Publishers, Incorporated. http://ebookcentral.proquest.com/lib/champlain/detail.action?docID=5495935
+4. Chaudhuri, A. (2018). _Internet of Things, for Things, and by Things_. Auerbach Publishers, Incorporated. http://ebookcentral.proquest.com/lib/champlain/detail.action?docID=5495935
 5. _China tightens rules on online news, network providers._ (2017, May 3). CNBC. https://www.cnbc.com/2017/05/02/china-tightens-rules-on-online-news-network-providers.html
 6. “Connected Trains: How IoT Is Driving the Future of Smart Rail Travel.” Business Operations, IBM, 27 Feb. 2019, www.ibm.com/blogs/internet-of-things/connected-trains-rail-travel/.
 7. Dean, A., & Agyeman, M. O. (2018). A Study of the Advances in IoT Security. _Proceedings of the 2nd International Symposium on Computer Science and Intelligent Control,_ 1–5. https://doi.org/10.1145/3284557.3284560

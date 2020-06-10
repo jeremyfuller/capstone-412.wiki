@@ -2,13 +2,10 @@ Our plan with this project is to inspect each device individually and determine 
 
 ****Necessary Materials for this Project****
 1. Smart Device
-
-* Sony NSZ-GS8 (Smart Adapter)
+Sony NSZ-GS8 (Smart Adapter)
 * Samsung model UN50F6400AF (smart TV)
 * WYZE Security Camera
 * WYZE Light Bulb
-
 2. Networking Devices
-
 * Two Network Taps 
 * Wireshark

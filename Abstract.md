@@ -2,5 +2,5 @@ The project’s main goal is the investigation into, then the hardening of “la
 
 ***
 
-****[Back](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)****
+****[Back to Table of Contents](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)****
 ****[Introduction](https://github.com/jeremyfuller/capstone-412/wiki/Introduction)****

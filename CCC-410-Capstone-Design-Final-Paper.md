@@ -1,1 +1,0 @@
-# Here's our Capstone Design Paper

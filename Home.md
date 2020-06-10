@@ -1,3 +1,3 @@
 Welcome to the capstone-412 wiki!
 
-###  CCC 410: Capstone Design Final Paper
+###  [CCC 410: Capstone Design Final Paper](https://github.com/jeremyfuller/capstone-412/wiki/Abstract)

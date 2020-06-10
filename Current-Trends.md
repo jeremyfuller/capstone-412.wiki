@@ -9,7 +9,7 @@ The third industry that will have a great impact from IoT is Technology. Busines
 According to the article “Five ways the Internet of Things is transforming businesses today”, the equipment in manufacturing, aviation, and other industries are gaining more observations into their everyday business operations and how their consumers use their products and services. There is also a movement towards edge computing in some industries to reduce latency by depending on remote, third-party data centers. When any company understands how their consumers use their products and services, they can satisfy their needs and enhance the customer’s experience. IoT can also help reduce costs of maintenance and time to repair something. UK construction company Laing O’Rourke is using digital twin technology to repair Rail transport. Digital twin technology is a digital model of resources that are represented in data form or in 3D representations. Dr. Graham Herries, Laing O’Rourke’s director of Digital Technologies said that the use of Laing O’Rourke’s digital twin technology can predict a train’s movements and decide when they need to return to the train depot for maintenance. It takes a person three hours per day to find out where a certain train needs to be every day, to make sure that it’s maintained regularly, and is running on schedule. With the use of digital twin technology, it takes nineteen seconds using Microsoft Azure to complete that. After, it’s evaluated by the workers for thirty minutes to make sure that everything is correct and that there are no mistakes (Hobbs, 2018).
 Below is a diagram of applications that will be used in IoT.
 
-## ****Subsection: Security and Privacy****
+### ****Subsection: Security and Privacy****
 
 Even though there are benefits to IoT, there are challenges. The seven main challenges are security, privacy, addressing mechanism, cost, energy consumption, standardization/interoperability, and data management. If a threat actor gains access to a network with IoT devices, they can have access to sensitive data on those devices and the security of those devices are compromised. This should be a priority and will require everyone to work together in order to protect these devices from being hacked.
 
@@ -20,8 +20,5 @@ The last challenge of IoT is Data Management. IoT devices and sensors are produc
 As we have discussed, the concept of The Internet of Things can be both beneficial as well as challenging in the world of technology. 
 
 Even though IoT is a complex piece of technology, malicious attackers have been able to get into networks. According to The Hacker News article _“Casino Gets Hacked Through Its Internet-Connected Fish Tank Thermometer”_, there was a group of hackers that got into a casino’s network through a fish tank that was connected to the Internet (Wei, n.d.). The hackers exploited a vulnerability in the thermometer to get into the network.
-
-
-
 ***
 ****[Back to Background](https://github.com/jeremyfuller/capstone-412/wiki/Background)**** 

@@ -1,4 +1,4 @@
-* Abstract
+* [Abstract](https://github.com/jeremyfuller/capstone-412/wiki/Abstract)
 * Introduction 
 * Background
 * Subsection: Security and Privacy

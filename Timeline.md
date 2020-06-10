@@ -17,4 +17,4 @@ Once the above questions are known, a series of attacks can be run against the d
 The resulting information will be compiled and made into the implementation and results section. These sections will be divided up by smart device so that there is no confusion as to who was working which. The discussion section will be completed as a collaborative effort by Jeremy and Ricky. This will involve a comparison between the two halves of the project and any differences gleaned between the two different types of devices. The future directions section will follow the same format.
 ***
 ****[Back to Table of Contents](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)****
-****[Timeline](https://github.com/jeremyfuller/capstone-412/wiki/Timeline)****
+****[References](https://github.com/jeremyfuller/capstone-412/wiki/References)****

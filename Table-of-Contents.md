@@ -6,3 +6,5 @@
 * [Timeline](https://github.com/jeremyfuller/capstone-412/wiki/Timeline)
 * [Ethical Concerns and Global Impact](https://github.com/jeremyfuller/capstone-412/wiki/Ethical-Concerns-and-Global-Impact)
 * [References](https://github.com/jeremyfuller/capstone-412/wiki/References)
+***
+****[Back to Home](https://github.com/jeremyfuller/capstone-412/wiki)****

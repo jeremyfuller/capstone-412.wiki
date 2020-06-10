@@ -15,7 +15,5 @@ Modbus can be used in supervisory control and data acquisition systems. Message 
 The Internet of Things World Forum came up with a reference model for IoT (Chaudhuri, 2018). The goal of this reference model is to understand the concepts and terminology that’s used in IoT and provides the functionalities necessary to see the benefits of IoT. Below is a diagram of the reference model.
 
 The I.O.T is shaping the current trends in technology. This is primarily due to the vast variety of use cases for the devices and their large marketability. There are a couple of technologies that lend themselves for use in IoT devices. They are radio frequency identification (RFID), Barcodes, Smartphone, Near Field Communication (NFC), and WiFi. (Sadiku, 2019). Below is a diagram of the rest that will be used for IoT.
-
 ***
-
 ****[Back to Background](https://github.com/jeremyfuller/capstone-412/wiki/Background)**** ****Current Trends****

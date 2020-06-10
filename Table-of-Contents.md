@@ -4,4 +4,4 @@
 * Subsection: Security and Privacy
 * Project Design
 * Ethical Concerns and Global Impact
-* References
+* [References](https://github.com/jeremyfuller/capstone-412/wiki/References)

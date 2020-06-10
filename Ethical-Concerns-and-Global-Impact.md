@@ -1,0 +1,7 @@
+There are some cultures where the project wouldn’t be acceptable. 
+Countries like China wouldn’t allow network tapping/network monitoring. The Internet in China is regulated, heavily monitored, and websites such as Facebook are blocked (Ming & Choudhury, 2017). Also, China is more strict on the usage of VPNs (Ming & Choudhury, 2017). In addition, the news is heavily monitored as well. News outlets are restricted on “what can be produced and distributed and require all services to be managed by party-sanctioned staff” (China tightens rules on online news, network providers, 2017).
+
+The project wouldn’t work effectively in all geographic regions because certain countries may have laws against network tapping/network monitoring. Some countries like China, block websites and traffic so this would prove difficult to monitor the network. In the United States, ISPs have to have Packet Capture technology under the Communications Assistance For Law Enforcement Act to monitor the internet and VOIP traffic (Wayback Machine, 2012).
+***
+****[Back to Table of Contents](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)****
+****[References](https://github.com/jeremyfuller/capstone-412/wiki/References)****

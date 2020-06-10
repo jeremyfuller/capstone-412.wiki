@@ -22,4 +22,7 @@
 22. _The IoT Attack Surface: Threats and Security Solutions - Security News - Trend Micro USA_. (n.d.). Retrieved April 20, 2020, from https://www.trendmicro.com/vinfo/us/security/news/internet-of-things/the-iot-attack-surface-threats-and-security-solutions  
 23. Towers-Clark, Charles. “UK To Introduce New Law For IoT Device Security.” _Forbes,_ Forbes Magazine, 2 May 2019, www.forbes.com/sites/charlestowersclark/2019/05/02/uk-to-introduce-new-law-for-iot-device-security/#58cbffaf579d.
 24. _Wayback Machine_. (2012, September 7). https://web.archive.org/web/20120907032500/http://www.baller.com/pdfs/ACE.pdf
-25. Wei, W. (n.d.). _Casino Gets Hacked Through Its Internet-Connected Fish Tank Thermometer_. The Hacker News. Retrieved April 28, 2020, from https://thehackernews.com/2018/04/iot-hacking-thermometer.html 
+25. Wei, W. (n.d.). _Casino Gets Hacked Through Its Internet-Connected Fish Tank Thermometer_. The Hacker News. Retrieved April 28, 2020, from https://thehackernews.com/2018/04/iot-hacking-thermometer.html
+
+***
+****[Back](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)****

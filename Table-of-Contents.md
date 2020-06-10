@@ -1,6 +1,6 @@
 * [Abstract](https://github.com/jeremyfuller/capstone-412/wiki/Abstract)
-* Introduction 
-* Background
+* [Introduction](https://github.com/jeremyfuller/capstone-412/wiki/Introduction) 
+* 
 * Subsection: Security and Privacy
 * Project Design
 * Ethical Concerns and Global Impact

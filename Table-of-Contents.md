@@ -1,5 +1,5 @@
 * Abstract
-### Introduction 
+1.  Introduction 
 ### Background
 ### Subsection: Security and Privacy
 ### Project Design

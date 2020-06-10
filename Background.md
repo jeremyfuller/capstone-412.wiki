@@ -5,4 +5,4 @@
 
 ***
 
-****[Back](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)****
+****[Back to Table of Contents](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)****

@@ -5,8 +5,6 @@ The first concept of an actual IoT device was from a Coca-cola machine at Carneg
 
 The Internet of Things can greatly improve the way we work. IoT devices can warn the operators if a wind or solar energy system needs a repair, needs immediate attention, or is due for an inspection. In addition, adaptive analytics can make sure that systems automatically balance energy loads to prevent the equipment from overheating (Ar-reyouchi et al., 2017). 
 Another benefit of IoT is that it can help automate processes for businesses. If a supply chain needs to schedule its manufacturing operations, then it can automate the production process by having the machine communicate with each other using sensors.
-
 ***
-
 ****[Back to Table of Contents](https://github.com/jeremyfuller/capstone-412/wiki/Background)****
 ****[Topic Theory](https://github.com/jeremyfuller/capstone-412/wiki/Topic-Theory)****

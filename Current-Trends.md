@@ -10,6 +10,17 @@ According to the article “Five ways the Internet of Things is transforming bus
 Below is a diagram of applications that will be used in IoT.
 
 ****Subsection: Security and Privacy****
+Even though there are benefits to IoT, there are challenges. The seven main challenges are security, privacy, addressing mechanism, cost, energy consumption, standardization/interoperability, and data management. If a threat actor gains access to a network with IoT devices, they can have access to sensitive data on those devices and the security of those devices are compromised. This should be a priority and will require everyone to work together in order to protect these devices from being hacked.
+
+Another challenge of IoT is the privacy of the items. Each device is sending out and sharing information to third-party vendors and the user might not know that. In order to make sure that privacy is well protected, the user should be informed that their information will be shared and sent out to third-party vendors. In addition, confidentiality of the data and security of the devices should be secure. The third challenge of IoT is Addressing Mechanism. In order for these devices to work, they must be connected to the Internet. Since IPv4 is being replaced by IPv6, IPv6 will make connecting IoT devices much easier due to the auto-configuration capabilities and improved security features. The fourth challenge of IoT is Cost. The cost of operating and maintaining these devices is a crucial component. Technologies such as radio frequency identification (RFID) and encryption are available to use. The fifth challenge of IoT is Standardization/Interoperability. This will be a challenge since standards are crucial to make sure that any new device added to any network can communicate with existing devices and equipment. In addition, standardization of technologies that are involved is important for system integration and this would mean that RFID, sensor networks, NFC, MEMS (Micro-Electro-Mechanical Systems), communication protocols, and IoT would have to be standardized. The Institute of Electrical and Electronics Engineers (IEEE) and the Internet of Things Global Initiative are working on developing IoT standards.
+
+The last challenge of IoT is Data Management. IoT devices and sensors are producing lots of data that needs to be processed and stored somewhere. The data that’s collected from these devices can be transmitted from one area to another without any rules in place (Sadiku, 2019). This information could be shared across borders without the user’s consent. This brings up the issues of legal and regulations that weren’t in place before IoT.
+
+As we have discussed, the concept of The Internet of Things can be both beneficial as well as challenging in the world of technology. 
+
+Even though IoT is a complex piece of technology, malicious attackers have been able to get into networks. According to The Hacker News article _“Casino Gets Hacked Through Its Internet-Connected Fish Tank Thermometer”_, there was a group of hackers that got into a casino’s network through a fish tank that was connected to the Internet (Wei, n.d.). The hackers exploited a vulnerability in the thermometer to get into the network.
+
+
 
 ***
 ****[Back to Background](https://github.com/jeremyfuller/capstone-412/wiki/Background)**** 

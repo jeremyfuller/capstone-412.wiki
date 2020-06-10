@@ -12,6 +12,7 @@ Our plan with this project is to inspect each device individually and determine 
 * Router that can display all traffic permissibly and keep detailed logs regarding the traffic
 
 ****Cost****
+
 Router that can display all traffic permissibly and keep detailed logs regarding the traffic.
 The possible cost of these products varies depending whether we can gain access to them, construct then or purchase them. As of right now the only things we may need to purchase are a fourth undetermined IOT device and a suitable wiretap. So approximately $50-300, I know this is a wide range, but it is dependent whether we must purchase a network tap from an online retailer or not.
 ***

@@ -1,1 +1,1 @@
-I'm still having trouble pinging 8.8.8.8 and browsing to google.com. I've tinkered with the router that I got from amazon with no luck either. I checked my home router settings and it's on a 255.255.248.0 subnet mask. Could this be the issue that's causing all this trouble? 
+Ricky - I'm still having trouble pinging 8.8.8.8 and browsing to google.com. I've tinkered with the router that I got from amazon with no luck either. I checked my home router settings and it's on a 255.255.248.0 subnet mask. Could this be the issue that's causing all this trouble? 

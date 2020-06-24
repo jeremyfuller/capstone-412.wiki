@@ -1,3 +1,7 @@
+> :bulb: This is a running narrative filled out at least weekly that captures your reflections and any notable events in your capstone since the last report. The purpose of this section is to provide a chronological record of your progress as opposed to discrete topic related notes.
+
+# Week of June 17
+
 Ricky - This week I've been trying to get Jim's new router that he gave me to work. It's a [Linksys Wireless-G Broadband router](https://www.linksys.com/us/support-product?pid=01t80000003KXPxAAO). I've been emailing him back and forth with suggestions on why his router doesn't have internet available. I've set the LAN static IP to 10.0.5.1/24 and the WAN interface to 192.168.1.250 with no luck. I've also set the gateway to 192.168.1.250 and still having trouble pinging 8.8.8.8 and browsing to google.com.
 I recently got this [router](https://www.amazon.com/GL-iNet-GL-AR750S-Ext-pre-Installed-Cloudflare-Included/dp/B07GBXMBQF) from amazon that I'll ticker around with. 
 

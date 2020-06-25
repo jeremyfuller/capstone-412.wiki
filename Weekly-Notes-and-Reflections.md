@@ -12,3 +12,4 @@ So I moved onto Nessus which doesn't work from a live drive, this I determined w
 # Week of June 24
 
 Ricky - I'm still having trouble pinging 8.8.8.8 and browsing to google.com. I've tinkered with the router that I got from amazon with no luck either. I checked my home router settings and it's on a 255.255.248.0 subnet mask. Could this be the issue that's causing all this trouble?
+* Changed the subnet mask on Jim's Linksys router to 255.255.248.0 and it still didn't work. 

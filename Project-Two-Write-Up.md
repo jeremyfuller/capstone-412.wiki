@@ -24,6 +24,7 @@ Gaining Access
 Analysis
 
 Ultimately it was very surprising the low number of 
+https://user-images.githubusercontent.com/47867040/85910555-82ee2a00-b7ed-11ea-90ad-b2962b59406b.PNG
 
 
 

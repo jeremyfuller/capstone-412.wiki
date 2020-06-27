@@ -27,4 +27,3 @@ Ultimately it was very surprising the low number of
 
 
 
-![](file:///C:/Users/johnj/Pictures/ccc4121.PNG)

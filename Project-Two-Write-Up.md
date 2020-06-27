@@ -12,19 +12,22 @@ Planning and Recon
 
 Scanning
 
--  I used NMap Nessus and OpenVAS to scan the device, only Nessus found anything of note. However NMap was able to get a range of possible versions the OS could be running. Nessus belives that the device is running linux kernal 2.6 whereas NMap says it could also be as old as 2.16. 
+-  I used NMap Nessus and OpenVAS to scan the device, only Nessus found anything of note. However NMap was able to get a range of possible versions the OS could be running. Nessus believes that the device is running linux kernal 2.6 whereas NMap says it could also be as old as 2.16. 
 
 - Nessus discovered that SSL version 2 and version 3 are supported by the device. This means that a Man in the middle attack could be  possible against the device. However im somewhat concerned because all out bound connections to apps are deteriorated. So demonstrating this might be difficult 
+- The actual basic results of the scan can be found here. https://github.com/jeremyfuller/capstone-412/issues/19
 
 Gaining Access
 
-- A DROWN attack might be possible Decrypting RSA with Obsolete and Weakened eNcryption
+- A DROWN attack might be possible. Decrypting RSA with Obsolete and Weakened eNcryption
 ![DROWN_diagram1](https://user-images.githubusercontent.com/47867040/85625075-dd925500-b638-11ea-97c5-20204037ac1b.jpg)
 
-Analysis
+Analysis-Reflection
 
-Ultimately it was very surprising the low number of 
-https://user-images.githubusercontent.com/47867040/85910555-82ee2a00-b7ed-11ea-90ad-b2962b59406b.PNG
+Ultimately I found it very odd that, despite the age and loss of support for the device, that it was as tightly buttoned up as it was. For example Netflix and other apps which bring up a logon prompt are not only depreciated, they don't even a display or establish a connection to the page that in the event of an ssl or tsl encryption failure, would even end in the loss of credentials. This led to an unfortunately abrupt end to the pen test with no easily viable way forward. This is ultimately good news to hear though, since these things can easily go by sitting on shelves turned on and conencted either through wifi or Ethernet
+ 
+
+
 
 
 

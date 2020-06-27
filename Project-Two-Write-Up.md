@@ -13,7 +13,7 @@ Planning and Recon
 Scanning
 
 -  I used NMap Nessus and OpenVAS to scan the device, only Nessus found anything of note. However NMap was able to get a range of possible versions the OS could be running. Nessus believes that the device is running linux kernal 2.6 whereas NMap says it could also be as old as 2.16. 
-
+![NMAP_diagram1](https://user-images.githubusercontent.com/47867040/85911109-eb8ad600-b7f0-11ea-94ca-08ccf5e1bdc1.PNG)
 - Nessus discovered that SSL version 2 and version 3 are supported by the device. This means that a Man in the middle attack could be  possible against the device. However im somewhat concerned because all out bound connections to apps are deteriorated. So demonstrating this might be difficult 
 - The actual basic results of the scan can be found here. https://github.com/jeremyfuller/capstone-412/issues/19
 

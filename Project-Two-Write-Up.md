@@ -2,6 +2,10 @@
 
 In this project, Jeremy is looking to do an in depth analysis of the device (The NSZ-GS8). This analysis takes the form of a pen test. The ultimate goal of the pen test is to show how older IOT devices can quickly become weak points in a networks security. The pen test will be implemented ina  home network setting and from within the network, not outside it.
 
+Initial Setup
+
+- In order to complete this task I needed to buy a passive wiretap off the internet. The exact one I bought can be found here https://www.ebay.com/i/223859747763?chn=ps. In Addition to this a stable version of metasploit was needed as a way of ensuring any known vulnerabilities could be properly demo'd. This was Difficult because metasploit can run on windows but is missing a great deal of features and possible database connections. In response to this I made a kali live drive which comes pre-configured to have metaspoit.
+
 Planning and Recon
 
 - Conducted internet research on the device. This resulted in the discovery of a rootkit for earlier versions of the device. The main exploit in this kit was due to a hardware mod installed on the main pcb of the device and because I am on the new hardware version was unhelpful to me https://www.defcon.org/images/defcon-20/dc-20-presentations/Xenofex/DEFCON-20-Xenofex-Panel-Hacking-the-GoogleTV.pdf
@@ -18,5 +22,8 @@ Gaining Access
 ![DROWN_diagram1](https://user-images.githubusercontent.com/47867040/85625075-dd925500-b638-11ea-97c5-20204037ac1b.jpg)
 
 Analysis
+
+- Ultimatly it was very surpirising the low number of 
+
 
 

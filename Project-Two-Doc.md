@@ -4,9 +4,11 @@ For this test I used a windows machine. The process for getting this cli tool is
 - Go to the downloads section and dowanload the windows self installer
 ![nmm](https://user-images.githubusercontent.com/47867040/86202097-51e46100-bb2f-11ea-9481-aa7ffd578ebb.PNG)
 - The limitations for nmap on windows machines are that it has troubling scanning its loopback address (127.0.0.0) and that some features are unsupported on wireless interfaces. Both devices for the test were on a wired etherent connection so this is irrelevent.
-## OpenVas Install
 -Run the Installer, install all components, choose a location ect
 -Launch an admin cmd and it should be ready to be used.
+## OpenVas Install
+- Comes Pre installed on Kali. 
+- Launch It as a service from the Cli as a super user 
 
 ## Metasploit install for windows and Kali
 ### For Kali 

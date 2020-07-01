@@ -4,7 +4,7 @@ In this project, Jeremy is looking to do an in depth analysis of the device (The
 
 Initial Setup
 
-- In order to complete this task I needed to buy a passive wiretap off the internet. The exact one I bought can be found here https://www.ebay.com/i/223859747763?chn=ps. In Addition to this a stable version of metasploit was needed as a way of ensuring any known vulnerabilities could be properly demo'd. This was Difficult because metasploit can run on windows but is missing a great deal of features and possible database connections. In response to this I made a kali live drive which comes pre-configured to have metaspoit.
+- In order to complete this task I needed to buy a passive wiretap off the internet. The exact one I bought can be found here https://www.ebay.com/i/223859747763?chn=ps. In Addition to this a stable version of metasploit was needed as a way of ensuring any known vulnerabilities could be properly demo'd. This was Difficult because metasploit can run on windows but is missing a great deal of features and possible database connections. In response to this I made a kali live drive which comes pre-configured to have metasploit.
 
 Planning and Recon
 
@@ -31,7 +31,7 @@ Gaining Access
 
 Analysis-Reflection
 
-Ultimately I found it very odd that, despite the age and loss of support for the device, that it was as tightly buttoned up as it was. For example Netflix and other apps which bring up a logon prompt are not only depreciated, they don't even a display or establish a connection to the page that in the event of an ssl or tsl encryption failure, would even end in the loss of credentials. This led to an unfortunately abrupt end to the pen test with no easily viable way forward. This is ultimately good news to hear though, since these things can easily go by sitting on shelves turned on and conencted either through wifi or Ethernet
+Ultimately I found it very odd that, despite the age and loss of support for the device, that it was as tightly buttoned up as it was. For example Netflix and other apps which bring up a logon prompt are not only depreciated, they don't even a display or establish a connection to the page that in the event of an ssl or tsl encryption failure, would even end in the loss of credentials. This led to an unfortunately abrupt end to the pen test with no easily viable way forward. This is ultimately good news to hear though, since these things can easily go by sitting on shelves turned on and connected either through wifi or Ethernet
  
 
 

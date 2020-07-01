@@ -14,5 +14,5 @@ So I moved onto Nessus which doesn't work from a live drive, this I determined w
 Ricky - I'm still having trouble pinging 8.8.8.8 and browsing to google.com. I've tinkered with the router that I got from amazon with no luck either. I checked my home router settings and it's on a 255.255.248.0 subnet mask. Could this be the issue that's causing all this trouble?
 * Changed the subnet mask on Jim's Linksys router to 255.255.248.0 and it still didn't work. 
 
-# Updates
+# Week of July 1
 * Connected Amazon router to home router via Ethernet cable. It works and I'm able to browse to google.com with no problems. I connected the Wyze camera and the Wyze light bulb to the Amazon router's Wi-Fi network with no problems at all. 

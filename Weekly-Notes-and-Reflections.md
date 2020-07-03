@@ -15,6 +15,6 @@ Ricky - I'm still having trouble pinging 8.8.8.8 and browsing to google.com. I'v
 * Changed the subnet mask on Jim's Linksys router to 255.255.248.0 and it still didn't work. 
 
 # Week of July 1
-Ricky * Connected Amazon router to home router via Ethernet cable. It works and I'm able to browse to google.com with no problems. I connected the Wyze camera and the Wyze light bulb to the Amazon router's Wi-Fi network with no problems at all. 
+Ricky - Connected Amazon router to home router via Ethernet cable. It works and I'm able to browse to google.com with no problems. I connected the Wyze camera and the Wyze light bulb to the Amazon router's Wi-Fi network with no problems at all. 
 
 Jeremy - Finished the write up for sprint 2. Wrote a documentation portion for sprint 2 on the wiki and made a demo. Started making the issues and milestones for the smart tv. Will be cleaning up the wiki tomorrow. 

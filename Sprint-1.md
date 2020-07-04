@@ -5,4 +5,4 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 
 # Day of July 3
 * Captured packets for one hour using Wireshark. Turned both devices on using the Wyze appplication on my phone. I filtered out the packets by the Wyze camera IP address 192.168.10.207 and only found UDP packets. I wanted to see if there were any packets coming from the Wyze light bulb IP address 192.168.10.124 and I found nothing. I will capture packets again, but I will turn both of the devices off and on to see if that does anything. 
-* Looked at the second Wireshark capture and I got a bunch of HTTP packets from both devices. 
+* Looked at the second Wireshark capture and I got a bunch of DNS, HTTP, LLMNR, MDNS, SSDP, TCP, TLSv1.2, and TCP packets from both devices. 

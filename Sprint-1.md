@@ -9,3 +9,4 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 
 # Day of July 4
 * Used Nmap to see what ports are open. I found two open TCP ports for the Wyze camera: 80/tcp and 10002/tcp. I didn't find any open ports for the Wyze light bulb.
+* Downloaded a Kali Linux iso from the website. Followed these [instructions](https://www.kali.org/docs/usb/kali-linux-live-usb-install/). Tried to flash it using Etcher and it didn't work since I kept getting an error. Tried a different tool, Rufus and that didn't work either since there was a different error. 

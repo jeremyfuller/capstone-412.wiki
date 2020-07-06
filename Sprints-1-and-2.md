@@ -1,4 +1,4 @@
-Ricky - For this project, I will be using Wireshark to capture packets from the Wyze Camera and the Wyze light bulb. After, I will analyze the packets and use Nessus and/or OpenVAS to see if there are any vulnerabilities for both devices. 
+Ricky - For this project, I will be using Wireshark to capture packets from the Wyze Camera and the Wyze light bulb. After, I will analyze the packets and use Nessus and OpenVAS to see if there are any vulnerabilities for both devices. 
 
 # Day of July 2
 * Completed research on both devices to see if there were any vulnerabilities that exists.

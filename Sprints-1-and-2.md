@@ -18,4 +18,4 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 * Used OpenVAS to see if there were any vulnerabilities for both devices. I couldn't find any so I downloaded Nessus for Kali Linux. It was stuck when I was installing the plugins so I downloaded it for Windows. I found a total of 17 vulnerabilities when using the default scan without making a new policy. 
 
 # Day of July 7
-*
+* Used Nessus again to see if there were actual vulnerabilities other than the ones I found under the "info" category. Unfortunately, I still found some under the same category. 

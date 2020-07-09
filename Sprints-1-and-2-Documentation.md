@@ -17,5 +17,4 @@ To install Nmap, I chose to use Windows for this machine.
 * Download Nessus Essentials from https://www.tenable.com/downloads/nessus
 * Go through the installation wizard
 * Your page should look like this in your browser with a login prompt. 
-
-https://user-images.githubusercontent.com/47866785/86969228-76e26080-c13b-11ea-83d7-1f29d79ba025.JPG
+![Nessus Login Page](https://user-images.githubusercontent.com/47866785/87095829-7915ef00-c20f-11ea-8396-0b5ed2903a09.JPG)

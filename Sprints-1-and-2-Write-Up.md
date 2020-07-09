@@ -6,6 +6,5 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 ### Scanning 
 * I used  used Nmap, OpenVAS, and Nessus. With Nmap, I found ports 80/tcp and 10002/tcp open. 
 ![Nmap Wyze Camera Ports](https://user-images.githubusercontent.com/47866785/87095758-508df500-c20f-11ea-8545-030e5cc42343.JPG)
-
 With OpenVAS, I wasn't able to find any vulnerabilities for both devices. With Nessus, I wasn't able to find any vulnerabilities.
 

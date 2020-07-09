@@ -2,9 +2,10 @@
 To install Nmap, I chose to use Windows for this machine.
 * Go to this link https://nmap.org/download.html
 * Go to the downloads section and download the windows self installer
+
 * Follow the directions (make sure to download all components.)
 * Save it to a folder, browse to that directory, and run it.   
-
+![Nmap Download Windows](https://user-images.githubusercontent.com/47866785/87095934-bb3f3080-c20f-11ea-956e-dc5c907798b3.JPG)
 # OpenVAS installation
 * OpenVAS comes already installed on Kali Linux 
 * Have to be root in order to launch it from the Terminal

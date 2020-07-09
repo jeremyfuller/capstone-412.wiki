@@ -8,5 +8,10 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 ![Nmap Wyze Camera Ports](https://user-images.githubusercontent.com/47866785/87095758-508df500-c20f-11ea-8545-030e5cc42343.JPG)
 With OpenVAS, I wasn't able to find any vulnerabilities for both devices. 
 ![OpenVAS Scan of Wyze Devices](https://user-images.githubusercontent.com/47866785/87096106-17a25000-c210-11ea-8ced-b8a9fd61bf41.JPG)
-With Nessus, I wasn't able to find any vulnerabilities.
+With Nessus, I wasn't able to find any vulnerabilities for both the Wyze Camera and the Wyze light bulb.
+## Wyze Camera
+![Nessus vulnerabilities Wyze Camera](https://user-images.githubusercontent.com/47866785/87096589-2e957200-c211-11ea-9d69-c694d8c53104.JPG)
+## Wyze light bulb
+![Nessus vulnerabilities Wyze light bulb](https://user-images.githubusercontent.com/47866785/87096597-30f7cc00-c211-11ea-8be8-0a774a4b096d.JPG)
+
 

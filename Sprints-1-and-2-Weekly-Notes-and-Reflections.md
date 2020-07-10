@@ -34,5 +34,7 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 * I browsed to http://192.168.10.207 and got to an empty webpage. 
 ![Wyze Camera Webpage](https://user-images.githubusercontent.com/47866785/87201379-f7e15980-c2ed-11ea-8ea0-3994b99c3577.png)
 * I tried browsing to port 10002 on the Wyze Camera and couldn't get access to it. I tried _wget_ and I couldn't grab what was on that port.
+
 ![Wyze Camera Port 10002 Access Issue](https://user-images.githubusercontent.com/47866785/87202797-d635a180-c2f0-11ea-9280-e1b0ffbc33be.png)
+
 ![Wyze Camera Port 10002](https://user-images.githubusercontent.com/47866785/87202695-98d11400-c2f0-11ea-9a82-483b1613b0c3.png) 

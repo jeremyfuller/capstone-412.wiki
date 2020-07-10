@@ -29,3 +29,7 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 ![Wireshark Capture Cell Phone Filter by IP](https://user-images.githubusercontent.com/47866785/87191575-b38c9400-c2c2-11ea-834c-c254673c9e63.JPG)
 
 # Day of July 10
+* I used _wget_ to see if I can grab the webpage for the Wyze Camera on port 80. This is what I got.
+![Wget Wyze Camera Port 80](https://user-images.githubusercontent.com/47866785/87201279-c5376100-c2ed-11ea-9e37-427a39eba5e0.png)
+* I browsed to http://192.168.10.207 and got to an empty webpage. 
+![Wyze Camera Webpage](https://user-images.githubusercontent.com/47866785/87201379-f7e15980-c2ed-11ea-8ea0-3994b99c3577.png)

@@ -22,7 +22,7 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 
 # Day of July 9
 * Looked at the Wyze forum and there's no API support for the Wyze devices unfortunately. 
-https://forums.wyzecam.com/t/bulb-api-or-protocol-details/44691
+  * https://forums.wyzecam.com/t/bulb-api-or-protocol-details/44691
 https://forums.wyzecam.com/t/api-for-download-and-control/32845
 
 * I also completed another Wireshark capture and I found 62 mDNS packets coming from my cell phone.

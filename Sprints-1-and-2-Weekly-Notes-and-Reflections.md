@@ -19,3 +19,9 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 
 # Day of July 7
 * Used Nessus again to see if there were actual vulnerabilities other than the ones I found under the "info" category. Unfortunately, I still found some under the same category. 
+
+# Day of July 9
+* Looked at the Wyze forum and there's no API support for the Wyze devices unfortunately. I also completed another Wireshark capture and I found 62 mDNS packets coming from my cell phone.
+![Wireshark Capture Cell Phone Filter by IP](https://user-images.githubusercontent.com/47866785/87191575-b38c9400-c2c2-11ea-834c-c254673c9e63.JPG)
+
+# Day of July 10

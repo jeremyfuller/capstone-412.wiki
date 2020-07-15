@@ -15,10 +15,10 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 * I ran into some problems when trying to create a Kali Linux bootable USB drive. I used the tool Rufus and I encountered errors that said that it wouldn't run. I tried Etcher and it worked. Used Nmap to scan the Wyze devices for some open ports. Found two TCP ports open for the Wyze Camera: 80/tcp and 10002/tcp. I couldn't find any open ports for the Wyze light bulb. 
 
 # Day of July 6
-* Used OpenVAS to see if there were any vulnerabilities for both devices. I couldn't find any so I downloaded Nessus for Kali Linux. It was stuck when I was installing the plugins so I downloaded it for Windows. I found a total of 17 vulnerabilities when using the default scan without making a new policy. 
+* Used OpenVAS to see if there were any vulnerabilities for both devices. I couldn't find any so I downloaded Nessus for Kali Linux. It was stuck when I was installing the plugins so I downloaded it for Windows. I wasn't able to find any vulnerabilities with Nessus. 
 
 # Day of July 7
-* Used Nessus again to see if there were actual vulnerabilities other than the ones I found under the "info" category. Unfortunately, I still found some under the same category. 
+* Used Nessus again to see if there were actual vulnerabilities other than the ones I found under the "info" category. Unfortunately, I still found some under the same category. Created a new scan with plugins and still wasn't able to find any vulnerabilities.
 
 # Day of July 9
 * Looked at the Wyze forum and there's no API support for the Wyze devices unfortunately. 

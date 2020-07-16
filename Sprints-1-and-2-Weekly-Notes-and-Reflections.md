@@ -46,3 +46,5 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 * Also found that there's a possible Reverse Proxy on port 80 for the Wyze Camera. 
 ![Nmap Possible Reverse Proxy Wyze camera](https://user-images.githubusercontent.com/47866785/87631428-cbcb3b80-c726-11ea-97c1-da2e7055fd68.png)
 
+![Nmap Wyze Camera Title of Webpage](https://user-images.githubusercontent.com/47866785/87633837-a42aa200-c72b-11ea-9a85-3bef32f0b097.png)
+

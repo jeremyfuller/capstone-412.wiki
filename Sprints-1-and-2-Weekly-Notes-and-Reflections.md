@@ -37,4 +37,9 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 
 ![Wyze Camera Port 10002 Access Issue](https://user-images.githubusercontent.com/47866785/87202797-d635a180-c2f0-11ea-9280-e1b0ffbc33be.png)
 
-![Wyze Camera Port 10002](https://user-images.githubusercontent.com/47866785/87202695-98d11400-c2f0-11ea-9a82-483b1613b0c3.png) 
+![Wyze Camera Port 10002](https://user-images.githubusercontent.com/47866785/87202695-98d11400-c2f0-11ea-9a82-483b1613b0c3.png)
+
+# Day of July 13 
+* I found what the three different headers are from the Wyze Camera. 
+![Nmap Wyze Camera HTTP Methods](https://user-images.githubusercontent.com/47866785/87629523-ba803000-c722-11ea-83a7-4a61258cb4ed.png)
+

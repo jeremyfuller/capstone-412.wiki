@@ -41,6 +41,7 @@ Ricky - For this project, I will be using Wireshark to capture packets from the 
 
 # Day of July 13 
 * I found what the three different HTTP methods are for the Wyze Camera using the Nmap Scripting Engine. They are GET, HEAD, and POST.
+
 ![Nmap Wyze Camera HTTP Methods](https://user-images.githubusercontent.com/47866785/87629523-ba803000-c722-11ea-83a7-4a61258cb4ed.png)
 * Also found that there's a possible Reverse Proxy on port 80 for the Wyze Camera. 
 ![Nmap Possible Reverse Proxy Wyze camera](https://user-images.githubusercontent.com/47866785/87631428-cbcb3b80-c726-11ea-97c1-da2e7055fd68.png)

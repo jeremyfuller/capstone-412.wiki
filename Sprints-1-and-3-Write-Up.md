@@ -19,11 +19,12 @@ With Nessus, I wasn't able to find any vulnerabilities for both the Wyze Camera 
 ![Nessus vulnerabilities Wyze light bulb](https://user-images.githubusercontent.com/47866785/87096597-30f7cc00-c211-11ea-8be8-0a774a4b096d.JPG)
 
 ### Metasploit
-* I wanted to see if there were any vulnerabilities for the Wyze Camera. I used the HTTP Header modeul in Metasploit and found that the Wyze Camera has 3 headers.
+* I wanted to see if there were any vulnerabilities for the Wyze Camera. I used the HTTP Header module in Metasploit and found that the Wyze Camera has 3 headers.
 ![Metasploit HTTP Header Wyze Camera](https://user-images.githubusercontent.com/47866785/87097348-fbec7900-c212-11ea-805a-2baa437ffaa8.JPG)
 
 ### Analysis and Reflection
 I found it interesting that both devices didn't have any known vulnerabilities and that the Wyze light bulb didn't have any open ports at all when using Nmap. I found one open port on the Wyze Camera. I will proceed on researching more to see if Wyze has API support for both devices and conducting more Wireshark captures to see if there's any packets coming to and from my cell phone, the Amazon router, and the Wyze cloud. 
+* Unfortunately, there's no API support for Wyze devices. Conducted a Wireshark capture and found mDNS packets coming from my cell phone. 
 
 
 

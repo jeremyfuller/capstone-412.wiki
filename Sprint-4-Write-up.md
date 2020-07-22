@@ -56,11 +56,12 @@ Just like with the tv adapter, the device accepts ssl 2.0 and 3.0 connections. T
 
 ![cap5](https://user-images.githubusercontent.com/47867040/88224027-6b606080-cc36-11ea-8d66-2cbf627ec9c2.PNG)
 ![cap7](https://user-images.githubusercontent.com/47867040/88224025-6ac7ca00-cc36-11ea-9b1a-7bb5cfbf9144.PNG)
+
+![cap6](https://user-images.githubusercontent.com/47867040/88224030-6b606080-cc36-11ea-80d6-65c73590fddf.PNG)
 Also the ciphers it uses in its ssl transmissions are inadequate (Bar Mitzvah and Sweet32)
 Bar mitzvah is rc4 which means that given enough examples of the cipher text a plaintext version could be derived
 Sweet32 is a medium strength encryption method that can be exploited as well
 
-![cap6](https://user-images.githubusercontent.com/47867040/88224030-6b606080-cc36-11ea-80d6-65c73590fddf.PNG)
 ![cap8](https://user-images.githubusercontent.com/47867040/88224021-6ac7ca00-cc36-11ea-84d1-5bcd995600a1.PNG)
 ![cap9](https://user-images.githubusercontent.com/47867040/88224023-6ac7ca00-cc36-11ea-8546-fd8ff8609c24.PNG)
 

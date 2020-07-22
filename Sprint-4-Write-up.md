@@ -41,14 +41,25 @@ NMap:
 
 After this scan I moved onto nessus to see if it found the same vulnerabilities.
 
-Nessus:
+### Nessus:
 
 ![cap1](https://user-images.githubusercontent.com/47867040/88224031-6b606080-cc36-11ea-9b2d-f41694243cdf.PNG)
+Unlike nmap nessus found with 59 percent certainty that the device was running linux kernel version 3.5. 3.8 3.9 or 3.10. NMap that it was significantly older. 
+The initial breakdown was very simular to the tv adapter, in terms of the number of each set. There were 2 high level, around 15 medium and 2 low severity and the rest being informational.
+
 ![cap2](https://user-images.githubusercontent.com/47867040/88224029-6b606080-cc36-11ea-922c-8996f3b98e28.PNG)
+
+
 ![ccap3](https://user-images.githubusercontent.com/47867040/88224026-6ac7ca00-cc36-11ea-80d1-0865bab50dc0.PNG)
 ![cap4](https://user-images.githubusercontent.com/47867040/88224032-6b606080-cc36-11ea-9854-0ba224b7635d.PNG)
+Just like with the tv adapter, the device accepts ssl 2.0 and 3.0 connections. This leaves it vulnerable to MITM attacks
+
 ![cap5](https://user-images.githubusercontent.com/47867040/88224027-6b606080-cc36-11ea-8d66-2cbf627ec9c2.PNG)
 ![cap7](https://user-images.githubusercontent.com/47867040/88224025-6ac7ca00-cc36-11ea-9b1a-7bb5cfbf9144.PNG)
+Also the ciphers it uses in its ssl transmissions are inadequate (Bar Mitzvah and Sweet32)
+Bar mitzvah is rc4 which means that given enough examples of the cipher text a plaintext version could be derived
+Sweet32 is a medium strength encryption method that can be exploited as well
+
 ![cap6](https://user-images.githubusercontent.com/47867040/88224030-6b606080-cc36-11ea-80d6-65c73590fddf.PNG)
 ![cap8](https://user-images.githubusercontent.com/47867040/88224021-6ac7ca00-cc36-11ea-84d1-5bcd995600a1.PNG)
 ![cap9](https://user-images.githubusercontent.com/47867040/88224023-6ac7ca00-cc36-11ea-8546-fd8ff8609c24.PNG)

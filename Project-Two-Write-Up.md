@@ -23,7 +23,7 @@ Following this I launched subsiquent scan to see if nmap could discover any obvi
 ![svv](https://user-images.githubusercontent.com/47867040/85911248-145f9b00-b7f2-11ea-963b-c26bfa065e2b.PNG)
 
 
-Following a subsequent attempt to use openvas to find things that nmap couldn't tot he same results I installed Nessus on first my laptop and then on windows.
+Following a subsequent attempt to use openvas to find things that nmap couldn't which got the same results I installed Nessus on my laptop and then on my windows desktop which was what I ended up using.
 ![ness](https://user-images.githubusercontent.com/47867040/85911339-ac5d8480-b7f2-11ea-9764-1cc6c4e32d7d.PNG)
 - Nessus discovered that SSL version 2 and version 3 are supported by the device. This means that a Man in the middle attack could be  possible against the device.
 - Screen caps for the scan can be found here. https://github.com/jeremyfuller/capstone-412/issues/19

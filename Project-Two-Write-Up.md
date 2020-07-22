@@ -30,12 +30,22 @@ Following a subsequent attempt to use openvas to find things that nmap couldn't 
 
 ### Gaining Access
 
-- A DROWN attack might be possible. Decrypting RSA with Obsolete and Weakened eNcryption
+- A DROWN attack might be possible. Decrypting RSA with Obsolete and Weakened encryption
 ![DROWN_diagram1](https://user-images.githubusercontent.com/47867040/85625075-dd925500-b638-11ea-97c5-20204037ac1b.jpg)
+
+### Gaining Access - Poodle attack
+
+Poodle stands for Padding Oracle On Downgraded Encryption Vulnerability. This a vulnerability discovered in 2014 that is used during MITM attacks.
+Its an inherent vulnerability that allows someone to decrypt the communication in 256 tries if the server is allowed to send the same transmission that many times over a new ssl connection
+
+Although this wouldn't give an attacker access to the tv it would allow them an easy way of decrypting communications to and from the device which could leed to login information being stolen
+
 
 ### Analysis-Reflection
 
-Ultimately I found it very odd that, despite the age and loss of support for the device, that it was as tightly buttoned up as it was. For example Netflix and other apps which bring up a logon prompt are not only depreciated, they don't even a display or establish a connection to the page that in the event of an ssl or tsl encryption failure, would even end in the loss of credentials. This led to an unfortunately abrupt end to the pen test with no easily viable way forward. This is ultimately good news to hear though, since these things can easily go by sitting on shelves turned on and connected either through wifi or Ethernet
+Compared to my other device, this one is more worrying because it has all the same problems as the tv adapter and it is still being used for its intended purpose.
+Not only that, it is even more susceptible to MITM attacks that the other device and its even communicating on the web even when you're not actively using it, making always actively vulnerable unless its powered off.
+
  
 
 

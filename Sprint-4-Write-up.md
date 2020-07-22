@@ -53,7 +53,10 @@ Nessus:
 ![cap8](https://user-images.githubusercontent.com/47867040/88224021-6ac7ca00-cc36-11ea-84d1-5bcd995600a1.PNG)
 ![cap9](https://user-images.githubusercontent.com/47867040/88224023-6ac7ca00-cc36-11ea-8546-fd8ff8609c24.PNG)
 
+### Analysis-Reflection
 
+Ultimately I found it very odd that, despite the age and loss of support for the device, that it was as tightly buttoned up as it was. For example Netflix and other apps which bring up a logon prompt are not only depreciated, they don't even a display or establish a connection to the page that in the event of an ssl or tsl encryption failure, would even end in the loss of credentials. This led to an unfortunately abrupt end to the pen test with no easily viable way forward. This is ultimately good news to hear though, since these things can easily go by sitting on shelves turned on and connected either through wifi or Ethernet
+ 
 
 
 

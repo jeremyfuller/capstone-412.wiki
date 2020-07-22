@@ -2,6 +2,10 @@
 
 In this project, Jeremy is looking to do an in depth analysis of the device (The NSZ-GS8). This analysis takes the form of a pen test. The ultimate goal of the pen test is to show how older IOT devices can quickly become weak points in a networks security. The pen test will be implemented ina  home network setting and from within the network, not outside it.
 
+Network Diagram
+
+- ![TV Adapter](https://user-images.githubusercontent.com/47867040/88159355-3115a580-cbdb-11ea-98a0-80d11585d5ed.png)
+
 Initial Setup
 
 - In order to complete this task I needed to buy a passive wiretap off the internet. The exact one I bought can be found here https://www.ebay.com/i/223859747763?chn=ps. In Addition to this a stable version of metasploit was needed as a way of ensuring any known vulnerabilities could be properly demo'd. This was Difficult because metasploit can run on windows but is missing a great deal of features and possible database connections. In response to this I made a kali live drive which comes pre-configured to have metasploit.

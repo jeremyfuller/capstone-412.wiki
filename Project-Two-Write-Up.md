@@ -33,12 +33,6 @@ Following a subsequent attempt to use openvas to find things that nmap couldn't 
 - A DROWN attack might be possible. Decrypting RSA with Obsolete and Weakened encryption
 ![DROWN_diagram1](https://user-images.githubusercontent.com/47867040/85625075-dd925500-b638-11ea-97c5-20204037ac1b.jpg)
 
-### Gaining Access - Poodle attack
-
-Poodle stands for Padding Oracle On Downgraded Encryption Vulnerability. This a vulnerability discovered in 2014 that is used during MITM attacks.
-Its an inherent vulnerability that allows someone to decrypt the communication in 256 tries if the server is allowed to send the same transmission that many times over a new ssl connection
-
-Although this wouldn't give an attacker access to the tv it would allow them an easy way of decrypting communications to and from the device which could leed to login information being stolen
 
 
 ### Analysis-Reflection

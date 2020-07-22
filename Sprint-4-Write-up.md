@@ -1,6 +1,6 @@
 ## Pen Test for Samsung model UN50F6400AF smart tv
 
-In this project, Jeremy is looking to do an in depth analysis of the device (The NSZ-GS8). This analysis takes the form of a pen test. The ultimate goal of the pen test is to show how older IOT devices can quickly become weak points in a networks security. The pen test will be implemented in a  home network setting and from within the network, not outside it.
+In this project, Jeremy is looking to do an in depth analysis of the Samsung model UN50F6400AF smart tv. This  tv debuted in 2013 for a list price of around $2100. This analysis takes the form of a pen test. The ultimate goal of the pen test is to show how older IOT devices can quickly become weak points in a networks security. The pen test will be implemented in a  home network setting and from within the network, not outside it.
 
 Network Diagram
 
@@ -8,3 +8,29 @@ Network Diagram
 ![Smart Tv](https://user-images.githubusercontent.com/47867040/88159576-78039b00-cbdb-11ea-9eda-095feac0f5fc.png)
 
 ### Initial Setup
+
+I used the same network tap that I used for the Tv adapter. I decided to stop using openVas as in the previous pentest it was a waste of time that didn't garner any results. Instead going forward I used Nmap and Nessus as my primary scanning tools. As a result of this Kali was only used for metasploit in this part of the project.
+
+### planning and Recon
+
+Initial research on the device came up with very little. Searching found me examples of smart tvs with security vulnerabilities but none of these were my specific model. I did get very close however. The model directly previous to this the, Samsung UN49MU8000 had a serious vulnerability regarding what kind of applications are allowed by the OS to run " The vulnerability on the Samsung UN49MU8000 appears when a user installs its corresponding Tizen remote control smartphone app. If the user opens a malicious webpage on the same smartphone, the cyber attacker who controls the web page can acquire the same access to the Samsung UN49MU8000 that they can acquire to TCL 55P605 by using a simpler cyberattack method." https://threatvector.cylance.com/en_us/home/many-popular-smart-tvs-have-serious-vulnerabilities.html. This cant correspond to my  model because the remote on my model, as far as I can tell, doesn't even have an app and instead is just a remote.
+
+### WireShark Catpure
+
+I used wireshark to analyze the traffic that the tv sent out and recieved. The main takeaways from the capture were:
+* The tv will occasionally make tcp connections regardless of user input. 
+* These connections are all through the apps that are installed on the tv
+* An example  of this is the tcp connection to  13.249.34.150, this is unable to be browsed to on computers because it is connected to an app on the tv.
+* All traffic outbound and inbound is encrypted after the key exchange. Before this exchange the tv only sends outs notification packets to the applications it wants an exchange with. 
+
+### Scanning
+NMap:
+* First I did an os scan and it returned it was running a linux kernel somewhere between 2.6 and 3.1 this was counter to what a latter nessus scan showed.
+![nmap2](https://user-images.githubusercontent.com/47867040/88220939-b2982280-cc31-11ea-8be5-4aebaaa0f8b3.PNG)
+* I ran a full vuln scan as well as a vuln dos scan against the machine next
+* The ddos scan  returned that  port 80 was “probably vulnerable to a slowloris attack however all other open ports were not. 443,  4443 and 7676
+* The vuln scan showed probably vulnerabilities regarding  slowlaris, ccs injection, weak key exchange strength and the ssl Poodle exploit 
+
+
+
+

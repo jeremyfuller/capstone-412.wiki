@@ -63,6 +63,12 @@ Bar mitzvah is rc4 which means that given enough examples of the cipher text a p
 Sweet32 is a medium strength encryption method that can be exploited as well
 
 ![cap8](https://user-images.githubusercontent.com/47867040/88224021-6ac7ca00-cc36-11ea-84d1-5bcd995600a1.PNG)
+### Gaining Access - Poodle attack
+
+Poodle stands for Padding Oracle On Downgraded Encryption Vulnerability. This a vulnerability discovered in 2014 that is used during MITM attacks.
+Its an inherent vulnerability that allows someone to decrypt the communication in 256 tries if the server is allowed to send the same transmission that many times over a new ssl connection
+
+Although this wouldn't give an attacker access to the tv it would allow them an easy way of decrypting communications to and from the device which could leed to login information being stolen
 ![cap9](https://user-images.githubusercontent.com/47867040/88224023-6ac7ca00-cc36-11ea-8546-fd8ff8609c24.PNG)
 
 ### Analysis-Reflection

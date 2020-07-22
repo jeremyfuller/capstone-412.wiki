@@ -26,6 +26,7 @@ I used wireshark to analyze the traffic that the tv sent out and recieved. The m
 ### Scanning
 NMap:
 * First I did an os scan and it returned it was running a linux kernel somewhere between 2.6 and 3.1 this was counter to what a latter nessus scan showed.
+
 ![nmap2](https://user-images.githubusercontent.com/47867040/88220939-b2982280-cc31-11ea-8be5-4aebaaa0f8b3.PNG)
 * I ran a full vuln scan as well as a vuln dos scan against the machine next
 * The ddos scan  returned that  port 80 was “probably vulnerable to a slowloris attack however all other open ports were not. 443,  4443 and 7676

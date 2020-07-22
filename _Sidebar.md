@@ -10,3 +10,4 @@
   * [CCC 412: Sprint 4 Documentation](https://github.com/jeremyfuller/capstone-412/wiki/Sprint-Two-and-Four-Doc)
   * [CCC 412: Sprint 4 Write Up](https://github.com/jeremyfuller/capstone-412/wiki/Sprint-4-Write-up)
   * [CCC 412: Sprint 4 Demo](https://drive.google.com/file/d/1pl2IIDPh7K4-B1kScXiHSjuAjxflR1CJ/view)
+  * [CCC 412: Sprint 1, 3 and 4 presentation]([Capstone Design Presentation .pptx](https://github.com/jeremyfuller/capstone-412/files/4962451/Capstone.Design.Presentation.pptx))

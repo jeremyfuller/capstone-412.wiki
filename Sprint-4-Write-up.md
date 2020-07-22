@@ -22,6 +22,7 @@ I used wireshark to analyze the traffic that the tv sent out and recieved. The m
 * These connections are all through the apps that are installed on the tv
 * An example  of this is the tcp connection to  13.249.34.150, this is unable to be browsed to on computers because it is connected to an app on the tv.
 * All traffic outbound and inbound is encrypted after the key exchange. Before this exchange the tv only sends outs notification packets to the applications it wants an exchange with. 
+![wire1](https://user-images.githubusercontent.com/47867040/88223172-09ebc200-cc35-11ea-99e0-4c3b0f251627.PNG)
 
 ### Scanning
 NMap:

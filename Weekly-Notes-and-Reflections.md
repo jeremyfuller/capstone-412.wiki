@@ -23,3 +23,7 @@ Jeremy - Finished the write up for sprint 2. Wrote a documentation portion for s
 
 Jeremy -  Finished the Pen Test for the smart tv, created the documentation and write up for sprint 3 and have mostly completed them. I didn't end up using metasploit for this sprint because no severe vulnerabilities were found on the tv
 
+#Week Of July 22
+
+Jeremy - completed the documentation, write up and demo. Cleaned up parts of the wiki.
+

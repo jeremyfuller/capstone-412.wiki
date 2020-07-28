@@ -2,7 +2,17 @@ Welcome to the capstone-412 wiki!
 
 # CCC 410: Capstone Design
 >:bulb: Our Capstone Design Project is the investigation into, then the hardening of “last gen” or legacy IOT devices. The project will investigate what the product’s purpose was, if the product still has full functionality in its intended role, and what type of communication can be intercepted coming out of the device/devices. The current list of devices we will be using are a Sony NSZ-GS8 tv adapter, a Samsung model UN50F6400AF smart tv, a WYZE camera, and a WYZE light bulb.
-* [Capstone Design Final Paper](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)
+* [Capstone Design Final Paper Table of Contents](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)
+* [Abstract](https://github.com/jeremyfuller/capstone-412/wiki/Abstract)
+* [Introduction](https://github.com/jeremyfuller/capstone-412/wiki/Introduction) 
+* [Background](https://github.com/jeremyfuller/capstone-412/wiki/Background)
+* [Project Design](https://github.com/jeremyfuller/capstone-412/wiki/Project-Design)
+* [Project Methodology](https://github.com/jeremyfuller/capstone-412/wiki/Project-Methodology) 
+* [Timeline](https://github.com/jeremyfuller/capstone-412/wiki/Timeline)
+* [Ethical Concerns and Global Impact](https://github.com/jeremyfuller/capstone-412/wiki/Ethical-Concerns-and-Global-Impact)
+* [References](https://github.com/jeremyfuller/capstone-412/wiki/References)
+***
+****[Back to Home](https://github.com/jeremyfuller/capstone-412/wiki)****
 
 
 # CCC 412: Capstone Senior Project

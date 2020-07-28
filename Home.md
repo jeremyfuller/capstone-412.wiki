@@ -1,5 +1,7 @@
 Welcome to the capstone-412 wiki!
 
-# CCC 412: ITS Capstone Senior Project 
+# CCC 410: Capstone Design
+* [Capstone Design Final Paper](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)
+# CCC 412: Capstone Senior Project 
 * [Abstract](https://github.com/jeremyfuller/capstone-412/wiki/Abstract)
 

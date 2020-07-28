@@ -28,7 +28,7 @@ Ricky - Completed both sprints 1 and 3 and completed the
 # Week Of July 22
 
 Ricky - Wasn't able to capture packets from Wireshark for the Wyze light bulb. Going to look into the issue. 
-7/27/20 Jeremy tried to help me with my issue of using WinSCP to log into the router. I was able to SSH into the GL.iNet AR75Os with his help. I will see if I can look to see if system logs will show the Wyze light bulb based on the Wyze light bulb IP address. 
+7/27/20 Today, Jeremy tried to help me with my issue of using WinSCP to log into the router. I was able to SSH into the GL.iNet GL-AR750S Travel Router with his help. I will see if I can look to see if system logs will show the Wyze light bulb based on the Wyze light bulb IP address. 
 
 Jeremy - completed the documentation, write up and demo. Cleaned up parts of the wiki.
 

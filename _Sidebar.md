@@ -1,6 +1,6 @@
 * [Home](Home)
   * [CCC 410: Capstone Design Final Paper](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)
-  * [CCC 412: ITS Capstone Senior Project Weekly Notes and Reflections](https://github.com/jeremyfuller/capstone-412/wiki/Weekly-Notes-and-Reflections)
+  * [CCC 412: Capstone Senior Project Weekly Notes and Reflections](https://github.com/jeremyfuller/capstone-412/wiki/Weekly-Notes-and-Reflections)
     * [Sprints 1 and 2 Weekly Notes and Reflections](https://github.com/jeremyfuller/capstone-412/wiki/Sprints-1-and-2-Weekly-Notes-and-Reflections)
   * [CCC 412: Sprint Two Write Up](https://github.com/jeremyfuller/capstone-412/wiki/Project-Two-Write-Up)
   * [CCC 412: Sprint Two Documentation Links](https://github.com/jeremyfuller/capstone-412/wiki/Sprint-Two-and-Four-Doc)

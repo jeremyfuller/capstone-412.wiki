@@ -1,6 +1,4 @@
 * [Home](Home)
-  * [CCC 412: Sprint Two Write Up](https://github.com/jeremyfuller/capstone-412/wiki/Project-Two-Write-Up)
-  * [CCC 412: Sprint Two Documentation Links](https://github.com/jeremyfuller/capstone-412/wiki/Sprint-Two-and-Four-Doc)
   * [CCC 412: Sprints 1 and 3 Documentation](https://github.com/jeremyfuller/capstone-412/wiki/Sprints-1-and-3-Documentation)
   * [CCC 412: Sprints 1 and 3 Write Up](https://github.com/jeremyfuller/capstone-412/wiki/Sprints-1-and-3-Write-Up)
   * [CCC 412: Sprint 4 Documentation](https://github.com/jeremyfuller/capstone-412/wiki/Sprint-Two-and-Four-Doc)

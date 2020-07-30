@@ -1,5 +1,7 @@
 Ricky - For this project, I will be using Wireshark to capture packets from the Wyze Camera and the Wyze light bulb. After, I will analyze the packets and use Nessus and OpenVAS to see if there are any vulnerabilities for both devices.
 
+![Capstone Design Network Map](https://user-images.githubusercontent.com/47866785/88973750-9a558280-d285-11ea-8d96-15f63028aff6.png)
+
 ### Planning and Recon Phase
 * Before I captured packets using Wireshark, I researched both devices to see if there were any vulnerabilites. Unfortunately, I didn't find any for the Wyze light bulb and I didn't find any vulnerabilities that weren't patched for the Wyze Camera. 
 

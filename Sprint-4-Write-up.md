@@ -13,9 +13,9 @@ I used the same network tap that I used for the Tv adapter. I decided to stop us
 
 ### planning and Recon
 
-Initial research on the device came up with very little. Searching found me examples of smart tvs with security vulnerabilities but none of these were my specific model. I did get very close however. The model directly previous to this the, Samsung UN49MU8000 had a serious vulnerability regarding what kind of applications are allowed by the OS to run " The vulnerability on the Samsung UN49MU8000 appears when a user installs its corresponding Tizen remote control smartphone app. If the user opens a malicious webpage on the same smartphone, the cyber attacker who controls the web page can acquire the same access to the Samsung UN49MU8000 that they can acquire to TCL 55P605 by using a simpler cyberattack method." https://threatvector.cylance.com/en_us/home/many-popular-smart-tvs-have-serious-vulnerabilities.html. This cant correspond to my  model because the remote on my model, as far as I can tell, doesn't even have an app and instead is just a remote.
+Initial research on the device came up with very little. Searching found me examples of smart tvs with security vulnerabilities but none of these were my specific model. I did get very close however. The model directly previous to this the, Samsung UN49MU8000 had a serious vulnerability regarding what kind of applications are allowed by the OS to run "The vulnerability on the Samsung UN49MU8000 appears when a user installs its corresponding Tizen remote control smartphone app. If the user opens a malicious webpage on the same smartphone, the cyber attacker who controls the web page can acquire the same access to the Samsung UN49MU8000 that they can acquire to TCL 55P605 by using a simpler cyberattack method." https://threatvector.cylance.com/en_us/home/many-popular-smart-tvs-have-serious-vulnerabilities.html. This doesn't correspond to my  model because the remote on my model, doesn't even have an app and instead is just a remote with microphone capabilities.
 
-### WireShark Catpure
+### WireShark Capture
 
 I used wireshark to analyze the traffic that the tv sent out and recieved. The main takeaways from the capture were:
 * The tv will occasionally make tcp connections regardless of user input. 

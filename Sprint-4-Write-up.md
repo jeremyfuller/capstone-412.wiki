@@ -30,7 +30,7 @@ NMap:
 
 ![nmap2](https://user-images.githubusercontent.com/47867040/88220939-b2982280-cc31-11ea-8be5-4aebaaa0f8b3.PNG)
 * I ran a full vuln scan as well as a vuln dos scan against the machine next
-* The ddos scan  returned that  port 80 was “probably vulnerable to a slowloris attack however all other open ports were not. 443,  4443 and 7676
+* The ddos scan  returned that  port 80 was “probably" vulnerable to a slowloris attack however all other open ports were not. 443,  4443 and 7676
 * The vuln scan showed possible vulnerabilities regarding  slowlaris, ccs injection, weak key exchange strength and the ssl Poodle exploit 
 ![nmap2 3](https://user-images.githubusercontent.com/47867040/88223839-1de3f380-cc36-11ea-953b-d2eeedbb5e64.PNG)
 ![nmap2 4](https://user-images.githubusercontent.com/47867040/88223849-23413e00-cc36-11ea-8fcf-7ae4ebe37937.PNG)

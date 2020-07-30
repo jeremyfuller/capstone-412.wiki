@@ -29,7 +29,7 @@ Welcome to the capstone-412 wiki!
   * [Sprint 3 Documentation Links](https://github.com/jeremyfuller/capstone-412/wiki/Sprints-1-and-3-Documentation)
 * [Sprint 4](https://github.com/jeremyfuller/capstone-412/wiki/Sprint-4-Write-up)
   * [Sprint 4 Documentation Links](https://github.com/jeremyfuller/capstone-412/wiki/Sprint-Two-and-Four-Doc)
-
+***
 
 ### Capstone Demos and Presentation
 * [Sprint 2 Demo](https://drive.google.com/file/d/1kgEF7rWKmkp2tqRIm-JnHs_pL6Fi47mb/view)

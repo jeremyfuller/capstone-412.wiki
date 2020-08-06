@@ -35,3 +35,7 @@ Jeremy - completed the documentation, write up and demo. Cleaned up parts of the
 
 Ricky - 7/27/20 Today, Jeremy tried to help me with my issue of using WinSCP to log into the router. I was able to SSH into the GL.iNet GL-AR750S Travel Router with his help. I will see if I can look to see if system logs will show the Wyze light bulb based on the Wyze light bulb IP address. Found the Wyze light bulb IP address in the System logs of the GL.iNet GL-AR750S Travel Router. It was only capturing DHCP packets. Updated our Wiki Home Page to a cleaner and professional look. 
 
+Ricky - 7/31/20 I found in the system logs of the GL.iNet GL-AR750S Travel Router some DHCP packets. I could only find those packets when I had the ethernet cable connected from my old laptop to the Travel Router. 
+
+Ricky - 8/1/20 I put a firewall rule to see if I can see just the logs coming from the Wyze light bulb. I think I did something wrong because it's not working. I will poke around at it some more.  
+

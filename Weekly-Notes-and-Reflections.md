@@ -41,7 +41,8 @@ Ricky - 8/1/20 I put a firewall rule to see if I can see just the logs coming fr
 
 Ricky - 8/5/20 I updated our Wiki sidebar to include our Demos and Presentation. 
 
-Ricky - 8/7/20 I found DHCP packets from the light bulb when the GL.iNet GL-AR750S Travel Router was connected to my home router for some reason.
+Ricky - 8/7/20 I found DHCP packets from the light bulb when the GL.iNet GL-AR750S Travel Router was connected to my home router for some reason under system logs when logged into the admin panel.
+
 ![GL-AR750S Router System Log DHCP Packets](https://user-images.githubusercontent.com/47866785/89724908-ee274080-d9d6-11ea-8c5d-612726a2f124.JPG)
 
 

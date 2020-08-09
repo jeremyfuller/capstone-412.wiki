@@ -39,3 +39,9 @@ Ricky - 7/31/20 I found in the system logs of the GL.iNet GL-AR750S Travel Route
 
 Ricky - 8/1/20 I put a firewall rule to see if I can see just the logs coming from the Wyze light bulb. I think I did something wrong because it's not working. I will poke around at it some more.  
 
+Ricky - 8/5/20 I updated our Wiki sidebar to include our Demos and Presentation. 
+
+Ricky - 8/7/20 I found DHCP packets from the light bulb when the GL.iNet GL-AR750S Travel Router was connected to my home router for some reason.
+![GL-AR750S Router System Log DHCP Packets](https://user-images.githubusercontent.com/47866785/89724908-ee274080-d9d6-11ea-8c5d-612726a2f124.JPG)
+
+

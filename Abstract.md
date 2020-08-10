@@ -2,3 +2,4 @@ The project’s main goal is the investigation into, then the hardening of “la
 ***
 ****[Back to Table of Contents](https://github.com/jeremyfuller/capstone-412/wiki/Table-of-Contents)****
 ****[Introduction](https://github.com/jeremyfuller/capstone-412/wiki/Introduction)****
+The results of the pen tests varied somewhat widely. Some devices like the light bulb were very hard to even find communicating on the network and others like the smart tv are seemingly always communicating out to the internet. This showed to us the large variety in how IOT devices are made to coexist on a home network. Furthermore the smart adapter and the smart tv both hard serious deficiencies in their ssl protocols which would leave then vulnerable to decryption if an attacker could get a connection inside the home network.

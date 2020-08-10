@@ -45,4 +45,6 @@ Ricky - 8/7/20 I found DHCP packets from the light bulb when the GL.iNet GL-AR75
 
 ![GL-AR750S Router System Log DHCP Packets](https://user-images.githubusercontent.com/47866785/89724908-ee274080-d9d6-11ea-8c5d-612726a2f124.JPG)
 
+Ricky - 8/10/20 I added an "About Us" page to our GitHub sidebar with our LinkedIn profiles. 
+
 

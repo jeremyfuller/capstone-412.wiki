@@ -47,4 +47,11 @@ Ricky - 8/7/20 I found DHCP packets from the light bulb when the GL.iNet GL-AR75
 
 Ricky - 8/10/20 I added an "About Us" page to our GitHub sidebar with our LinkedIn profiles. 
 
+# Week of October 28
+* Ricky - I took a little break from working on this over the Summer. 
+I am able to SCP and SSH into the GL.iNter GL Travel Router. 
+I adjusted the Firewall rules under the _Advanced_ settings in the Router interface so that logs show up under _syslog_. 
+I installed tcpdump using _opkg install update_ and _opkg install tcpdump_.
+This week, I will capture the Wyze camera and the Wyze light bulb on each interface to see where the packets are going using tcpdump. 
+
 

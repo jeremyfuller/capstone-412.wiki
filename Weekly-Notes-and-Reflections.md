@@ -54,4 +54,6 @@ I adjusted the Firewall rules under the _Advanced_ settings in the Router interf
 I installed tcpdump using _opkg install update_ and _opkg install tcpdump_.
 This week, I will capture the Wyze camera and the Wyze light bulb on each interface to see where the packets are going using tcpdump. 
 
+* Ricky - 10/30/20 Using the command _tcpdump -i wlan1 -w tcpdump.pcap_, I was able to capture traffic for 5 minutes on the Wyze camera. 
+
 

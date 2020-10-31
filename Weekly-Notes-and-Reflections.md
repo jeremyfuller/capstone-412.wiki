@@ -54,7 +54,7 @@ I adjusted the Firewall rules under the _Advanced_ settings in the Router interf
 I installed tcpdump using _opkg install update_ and _opkg install tcpdump_.
 This week, I will capture the Wyze camera and the Wyze light bulb on each interface to see where the packets are going using tcpdump. 
 
-* Ricky - 10/30/20 Using the command _tcpdump -i wlan1 -w tcpdump.pcap_, I captured traffic for 5 minutes on the Wyze camera. I found four DNS packets going to AWS from the Wyze Camera. I will analyze the packets on the Wyzye camera to see if I can pinpoint when I turned on the camera. I will also capture traffic on the Wyze light bulb tomorrow 10/31/20. 
+* Ricky - 10/30/20 Using the command _tcpdump -i wlan1 -w tcpdump.pcap_, I captured traffic for 5 minutes on the Wyze camera. I found four DNS packets going to AWS from the Wyze Camera. I will analyze the packets on the Wyze camera to see if I can pinpoint when I turned on the camera. I will also capture traffic on the Wyze light bulb tomorrow 10/31/20. 
 
 ![Wyze Camera DNS AWS](https://user-images.githubusercontent.com/47866785/97768721-8d9e3000-1afb-11eb-946d-83ca83b540a5.jpg)
 

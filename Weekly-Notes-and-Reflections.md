@@ -58,6 +58,8 @@ This week, I will capture the Wyze camera and the Wyze light bulb on each interf
 
 ![Wyze Camera DNS AWS](https://user-images.githubusercontent.com/47866785/97768903-e7532a00-1afc-11eb-9912-3e4e17c0e544.jpg)
 
+# Week of November 11, 2020
+* Ricky - I withdrew from CCC 412: ITS Capstone Senior Project and I'm taking next semester (Spring 2021) off. I will pick up where I left off in the Fall 2021 semester. 
 
 
 

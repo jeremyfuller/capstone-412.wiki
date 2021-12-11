@@ -1,4 +1,5 @@
-* [About Us](https://github.com/jeremyfuller/capstone-412/wiki/About-Us)
+* [Home](https://github.com/jeremyfuller/capstone-412/wiki)  
+  * [About Us](https://github.com/jeremyfuller/capstone-412/wiki/About-Us)
   * [Sprints 1 and 3 Demo](https://drive.google.com/file/d/1iYf4zbyshkbJRCQhkRFYaGrGgmQms4xl/view?usp=sharing)
   * [Sprint 2 Demo](https://drive.google.com/file/d/1kgEF7rWKmkp2tqRIm-JnHs_pL6Fi47mb/view)
   * [Sprint 4 Demo](https://drive.google.com/file/d/1pl2IIDPh7K4-B1kScXiHSjuAjxflR1CJ/view)

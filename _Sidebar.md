@@ -1,0 +1,1 @@
+* [About Us](https://github.com/jeremyfuller/capstone-412/wiki/About-Us)
